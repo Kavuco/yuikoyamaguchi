@@ -1,117 +1,167 @@
+
 <!DOCTYPE html>
 <html lang="ja">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yuiko Yamaguchi</title>
-	<link rel="icon" href="favicon.ico" type="image/x-icon">
-    
-    <style>
-        /* 全体のスタイル */
-        * {
-            font-family: "Helvetica", "Arial", sans-serif;
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        body {
-            background-color: #FFFFFF;
-            color: #000000;
-            text-align: left;
-            padding: 2rem;
-        }
+<title>Yuiko Yamaguchi</title>
 
-        /* ヘッダー */
-        header {
-            padding: 1rem;
-        }
+<link rel="icon" href="favicon.ico" type="image/x-icon">
 
-        h1 {
-            font-size: 2rem;
-			font-weight: normal;
-            margin-bottom: 1rem;
-			letter-spacing: 0.03em;  /* 文字の間隔を少し広げる */
-        }
+<style>
 
-        /* ナビゲーション */
-        nav {
-            text-align: left; /* リストを左揃えにする */
-        }
+/* 全体のスタイル */
+* {
+    font-family: "Helvetica", "Arial", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        nav ul {
-            list-style: none; /* 点（●）を消す */
-            padding: 0;
-        }
+body {
+    background-color: #FFFFFF;
+    color: #000000;
+    text-align: left;
+    padding: 2rem;
+}
 
-        nav li {
-            margin: 10px 0; /* 縦に並べるための余白 */
-        }
+/* ヘッダー */
+header {
+    padding: 1rem;
+    letter-spacing: 0.04em;
+    line-height: 1.8;
+}
 
-        nav a {
-            text-decoration: none;
-            font-size: 1.2rem;
-			letter-spacing: 0.03em;
-            font-weight: normal;
-            color: #000000;
-            transition: color 0.3s ease-in-out;
-            display: block; /* 縦並びを明確にする */
-        }
+/* タイトル */
+h1 {
+    font-size: 2rem;
+    font-weight: normal;
+    letter-spacing: 0.06em;
+    margin-bottom: 2rem;
+}
 
-        nav a:hover {
-            color: #BBFF64;
-        }
-		#idleImage {
+/* ナビゲーション */
+nav {
+    text-align: left;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav li {
+    margin-bottom: 0.8rem;
+    line-height: 1.8;
+}
+
+nav a {
+    text-decoration: none;
+    font-size: 1rem;
+    letter-spacing: 0.05em;
+    font-weight: normal;
+    color: #000000;
+    transition: color 0.3s ease-in-out;
+    display: block;
+}
+
+nav a:hover {
+    color: #BBFF64;
+}
+
+/* 待機時の画像 */
+#idleImage {
     display: none;
     position: fixed;
-    top: 50%;          /* 縦中央 */
-    left: 0;           /* 完全に左端 */
-    margin: 0;         /* 念のため余白をリセット */
+    top: 50%;
+    left: 0;
+    margin: 0;
     transform: translateY(-50%);
     z-index: 9999;
     max-width: 300px;
+    width: auto;
     height: auto;
 }
-    </style>
+
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+
+    header {
+        padding: 0.5rem;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    #idleImage {
+        max-width: 70vw;
+    }
+}
+
+</style>
 </head>
 
 <body>
-    <header>
-        <h1>Yuiko Yamaguchi</h1>
-        <nav>
-            <ul>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-              
-            </ul>
-        </nav>
-    </header>
-	 <img id="idleImage" src="inu.png" alt="my inu supplies for u">
 
-    <script>
-        let idleTimer;
-        const idleTime = 5000; // 5秒
-        const idleImage = document.getElementById("idleImage");
+<header>
 
-        function showIdleImage() {
-            idleImage.style.display = "block";
-        }
+    <h1>Yuiko Yamaguchi</h1>
 
-        function hideIdleImage() {
-            idleImage.style.display = "none";
-        }
+    <nav>
+        <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
 
-        function resetTimer() {
-            hideIdleImage();
-            clearTimeout(idleTimer);
-            idleTimer = setTimeout(showIdleImage, idleTime);
-        }
+</header>
 
-        // マウスが動いたらリセット
-        document.addEventListener("mousemove", resetTimer);
+<!-- 待機時に表示する画像 -->
+<img id="idleImage" src="inu.png" alt="my inu supplies for u">
 
-        // ページ読み込み時にスタート
-        resetTimer();
-    </script>
+<script>
+
+// 待機時間の設定
+let idleTimer;
+const idleTime = 5000;
+
+// 画像の取得
+const idleImage = document.getElementById("idleImage");
+
+// 画像を表示
+function showIdleImage() {
+    idleImage.style.display = "block";
+}
+
+// 画像を非表示
+function hideIdleImage() {
+    idleImage.style.display = "none";
+}
+
+// タイマーをリセット
+function resetTimer() {
+    hideIdleImage();
+    clearTimeout(idleTimer);
+    idleTimer = setTimeout(showIdleImage, idleTime);
+}
+
+// ユーザー操作を検知
+document.addEventListener("mousemove", resetTimer);
+document.addEventListener("mousedown", resetTimer);
+document.addEventListener("keydown", resetTimer);
+document.addEventListener("touchstart", resetTimer);
+document.addEventListener("scroll", resetTimer);
+
+// ページ読み込み時にタイマー開始
+resetTimer();
+
+</script>
+
 </body>
 </html>
