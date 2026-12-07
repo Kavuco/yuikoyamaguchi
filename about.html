@@ -1,95 +1,148 @@
+
 <!doctype html>
 <html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>About - Yuiko Yamaguchi</title>
-	<link rel="icon" href="favicon.ico" type="image/x-icon">
-	<meta name="description" content="Yamaguchi Yuiko | 山口結子 | 宮城県出身のクリエイター。">
-	<meta name="keywords" content="Yamaguchi Yuiko, 山口結子, Miyagi, art,creator, クリエイター, アート,デザイン,コミュニケーション,コミュニティー">
-	 <style>
-        /* 全体のスタイル */
-        * {
-            font-family: "Helvetica", "Arial", sans-serif;
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
 
-        body {
-            background-color: #FFFFFF;
-            color: #000000;
-            text-align: left;
-            padding: 2rem;
-        }
+<link rel="icon" href="favicon.ico" type="image/x-icon">
 
-        /* ヘッダー */
-        header {
-            padding: 1rem;
-			letter-spacing: 0.03em;
-        }
+<meta name="description" content="Yamaguchi Yuiko | 山口結子 | 宮城県出身のクリエイター。">
+<meta name="keywords" content="Yamaguchi Yuiko, 山口結子, Miyagi, art, creator, クリエイター, アート, デザイン, コミュニケーション, コミュニティー">
 
-        h1 {
-            font-size: 2rem;
-			font-weight: normal;
-			letter-spacing: 0.03em;
-            margin-bottom: 1rem;
-        }
+<style>
 
-        /* ナビゲーション */
-        nav {
-            text-align: left; /* リストを左揃えにする */
-			margin-top: 3rem; 
-        }
+/* 全体のスタイル */
+* {
+    font-family: "Helvetica", "Arial", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-       
-		 nav ul {
-  list-style: none;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;; /* 中央寄せ。space-betweenやspace-aroundでもOK */
-  gap: 1rem; /* アイテム間のスペース */
-　
+body {
+    background-color: #FFFFFF;
+    color: #000000;
+    text-align: left;
+    padding: 2rem;
+}
+
+/* ヘッダー */
+header {
+    padding: 1rem;
+    letter-spacing: 0.04em;
+    line-height: 1.8;
+}
+
+/* タイトル */
+h1 {
+    font-size: 2rem;
+    font-weight: normal;
+    letter-spacing: 0.06em;
+    margin-bottom: 2rem;
+}
+
+/* プロフィール */
+header p {
+    font-size: 1rem;
+    letter-spacing: 0.04em;
+}
+
+/* 名前 */
+.profile-name {
+    margin-bottom: 1.5rem;
+}
+
+.profile-name p {
+    line-height: 1.6;
+    letter-spacing: 0.06em;
+}
+
+/* プロフィール情報 */
+.profile-info p {
+    line-height: 1.8;
+    margin-bottom: 0.4rem;
+}
+
+/* ナビゲーション */
+nav {
+    text-align: left;
+    margin-top: 3rem;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 1.5rem;
 }
 
 nav li {
-  line-height: 1.5;
+    line-height: 1.5;
 }
 
 nav a {
-  text-decoration: none;
-  letter-spacing: 0.03em;
-  font-size: 1rem;
-  font-weight: normal;
-  color: #000000;
-  transition: color 0.3s ease-in-out;
-  display: block;
+    text-decoration: none;
+    letter-spacing: 0.05em;
+    font-size: 1rem;
+    font-weight: normal;
+    color: #000000;
+    transition: color 0.3s ease-in-out;
+    display: block;
 }
 
 nav a:hover {
-  color: #BBFF64;
+    color: #BBFF64;
 }
 
-    </style>
+/* スマートフォン対応 */
+@media (max-width: 600px) {
+    body {
+        padding: 1rem;
+    }
+
+    header {
+        padding: 0.5rem;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+}
+
+</style>
 </head>
 
 <body>
-	<header>
-        <h1>About</h1>
-		<p>Yamaguchi Yuiko</p>
-		<p>山口結子</p>
-       <p>Researcher</p>
-		<p>Born in 2000, from Miyagi, Japan.</p>
-		<p>Cultural Activities ,Community Design</p>
-		
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>  <!-- トップページに戻るリンク -->
-				<li><a href="contact.html">Contact</a></li>
-                <li><a href="works.html">Works</a></li>
-            </ul>
-        </nav>
-    </header>
+
+<header>
+
+    <h1>About</h1>
+
+    <div class="profile-name">
+        <p>Yamaguchi Yuiko</p>
+        <p>山口結子</p>
+    </div>
+
+    <div class="profile-info">
+        <p>Researcher</p>
+        <p>Born in 2000, from Miyagi, Japan.</p>
+        <p>Cultural Activities, Community Design</p>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="works.html">Works</a></li>
+        </ul>
+    </nav>
+
+</header>
+
 </body>
 </html>
