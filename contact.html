@@ -1,0 +1,120 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact - Yuiko Yamaguchi</title>
+	<link rel="icon" href="favicon.ico" type="image/x-icon">
+	 <style>
+        /* 全体のスタイル */
+        * {
+            font-family: "Helvetica", "Arial", sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #FFFFFF;
+            color: #000000;
+            text-align: left;
+            padding: 2rem;
+        }
+
+        /* ヘッダー */
+        header {
+            padding: 1rem;
+			letter-spacing: 0.03em;
+        }
+
+        h1 {
+            font-size: 2rem;
+			font-weight: normal;
+			letter-spacing: 0.03em;
+            margin-bottom: 1rem;
+        }
+
+        /* ナビゲーション */
+        nav {
+            text-align: left; /* リストを左揃えにする */
+        }
+
+        nav ul {
+            list-style: none; /* 点（●）を消す */
+            padding: 0;
+			display: flex;  /* 横並びにする */
+    　　　　 justify-content: flex-start;  /* 左端に配置 */
+        }
+
+        nav li {
+            margin: 0 15px 0 0; /* 縦に並べるための余白 */
+			line-height: 15;  /* 行間を広めに */
+        }
+
+        nav a {
+            text-decoration: none;
+			letter-spacing: 0.03em;
+            font-size: 1rem;
+            font-weight: normal;
+            color: #000000;
+            transition: color 0.3s ease-in-out;
+            display: block; /* 縦並びを明確にする */
+        }
+
+        nav a:hover {
+            color: #BBFF64;
+        }
+		 
+		  /* SNS アイコンのスタイル */
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 45px;
+        }
+
+        .social-icons a {
+            display: inline-block;
+            width: 60px; /* アイコンサイズ */
+            height: 60px;
+        }
+
+        .social-icons img {
+            width: 100%;
+            height: auto;
+            border-radius: 10px; /* 角を少し丸める */
+            transition: transform 0.3s ease-in-out;
+        }
+
+        .social-icons img:hover {
+            transform: scale(1.1); /* ホバー時に少し拡大 */
+        }
+    </style>
+</head>
+
+<body>
+	<header>
+        <h1>Contact</h1>
+        <p>All my friends are watching, I can hear them talking.</p>
+		<!-- SNS アイコンリンク -->
+    <div class="social-icons">
+        <a href="https://x.com/kavu_co" target="_blank">
+            <img src="twitter.jpg" alt="X">
+        </a>
+        <a href="https://www.instagram.com/kavu.co/" target="_blank">
+            <img src="insta.jpg" alt="Instagram">
+        </a>
+		<a href="https://kavu05.tumblr.com/" target="_blank">
+        <img src="tri.jpg" alt="Tumblr">
+    </a>
+    </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>  <!-- トップページに戻るリンク -->
+                <li><a href="about.html">About</a></li>
+                <li><a href="works.html">Works</a></li>
+            </ul>
+        </nav>
+    </header>
+	
+</body>
+</html>
